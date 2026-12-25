@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白慰扣桨mv_原创音乐视频制作_影像品牌官网</title>
+<meta name="description" content="白慰扣桨mv 是一支专注原创音乐视频制作的影像品牌，提供创意提案、分镜脚本、拍摄执行与后期调色全流程服务，长期与独立音乐人及品牌方合作。">
+<meta name="keywords" content="白慰扣桨mv,原创音乐视频制作,影像品牌,音乐视频拍摄,分镜脚本,调色后期">
+<meta name="theme-color" content="#1b6b6a">
+<meta property="og:title" content="白慰扣桨mv_原创音乐视频制作_影像品牌官网">
+<meta property="og:description" content="白慰扣桨mv 专注原创音乐视频与影像表达，从创意提案到 4K 母版交付，把一首歌拍成一片风景。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://baiweikoujiang.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "白慰扣桨mv",
+  "url": "https://baiweikoujiang.example.com/",
+  "description": "白慰扣桨mv 原创音乐视频与影像制作品牌，覆盖创意提案、分镜脚本、拍摄执行与后期调色全流程。",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["原创音乐视频制作", "影像拍摄", "分镜脚本", "后期调色"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "商务合作",
+    "email": "hello@baiweikoujiang.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "白慰扣桨mv 官方网站",
+  "url": "https://baiweikoujiang.example.com/",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Organization", "name": "白慰扣桨mv"}
+}
+</script>
+<style>
+:root{
+  --ink:#12283a;
+  --ink-soft:#1d3a52;
+  --primary:#1b6b6a;
+  --primary-dark:#134f4f;
+  --primary-light:#2a8b86;
+  --accent:#ef6f4b;
+  --accent-soft:#f6a288;
+  --bg:#f3f6f8;
+  --surface:#ffffff;
+  --muted:#54697a;
+  --line:#dbe4ea;
+  --radius:16px;
+  --shadow:0 18px 34px rgba(18,40,58,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.28;letter-spacing:.01em;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+section[id]{scroll-margin-top:88px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,246,248,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:70px}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;text-decoration:none;
+  color:var(--primary-dark);padding:.2rem 0;
+}
+.logo span{color:var(--accent)}
+.primary-nav{display:flex;align-items:center;gap:clamp(.5rem,1.6vw,1.4rem)}
+.primary-nav a{
+  text-decoration:none;color:var(--muted);font-size:.95rem;padding:.35rem .15rem;border-radius:8px;
+  transition:color .2s ease,background .2s ease;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{color:var(--primary-dark);background:#e7eff1}
+.primary-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-cta{background:var(--primary);color:#fff;padding:.5rem 1.05rem;border-radius:999px;font-weight:600;transition:background .2s ease,transform .2s ease}
+.nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px)}
+.nav-toggle{
+  display:none;width:46px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;
+  cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);transition:transform .25s ease,opacity .25s ease}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .primary-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius);
+    box-shadow:var(--shadow);padding:.4rem 1.1rem 1.1rem;
+  }
+  .primary-nav.is-open{display:flex}
+  .primary-nav a{padding:.85rem .2rem;border-bottom:1px solid var(--line);font-size:1rem}
+  .primary-nav a:last-of-type{border-bottom:0}
+  .nav-cta{margin-top:.9rem;text-align:center;border-bottom:0}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf2f4;
+  background:linear-gradient(150deg,#1d7d78 0%,#1a4a5e 52%,#12283a 100%);
+  padding:clamp(3.2rem,8vw,6rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero::before{
+  content:"";position:absolute;width:70vw;height:70vw;right:-22vw;bottom:-42vw;
+  background:radial-gradient(circle at 50% 50%,rgba(239,111,75,.45),rgba(239,111,75,0) 62%);
+  pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(18,40,58,.55),rgba(18,40,58,0) 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;max-width:820px}
+.eyebrow{
+  display:inline-block;margin:0 0 1.1rem;padding:.35rem .9rem;border:1px solid rgba(234,242,244,.45);
+  border-radius:999px;font-size:.82rem;letter-spacing:.14em;color:#d7e8ea;text-transform:none;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.2rem);font-weight:800;color:#fff;
+  margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe0e4;max-width:640px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin:1.6rem 0 2.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border:0;
+  padding:.82rem 1.5rem;border-radius:999px;transition:transform .2s ease,background .2s ease,box-shadow .2s ease,color .2s ease;
+}
+.btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#2a1407;box-shadow:0 10px 24px rgba(239,111,75,.35)}
+.btn-primary:hover{background:#f9784f;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf2f4;border:1px solid rgba(234,242,244,.5)}
+.btn-ghost:hover{background:rgba(234,242,244,.13);transform:translateY(-2px)}
+.hero-stats{
+  list-style:none;margin:0;padding:1.4rem 0 0;border-top:1px solid rgba(234,242,244,.28);
+  display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+}
+.hero-stats strong{display:block;font-size:1.6rem;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.86rem;color:#a9c4c9}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.8rem,6vw,5rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.15rem);font-weight:800;margin-bottom:.5rem}
+.section-head p{color:var(--muted);margin:0}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--primary);
+  font-weight:700;margin-bottom:.6rem;
+}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+@media (min-width:900px){.about-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1fr)}}
+.about-media{margin:0;position:relative}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover}
+.about-media figcaption{
+  margin-top:.7rem;font-size:.85rem;color:var(--muted);
+}
+.about-copy h2{font-size:clamp(1.5rem,3vw,2.05rem);font-weight:800}
+.pillars{display:grid;gap:1rem;grid-template-columns:1fr;margin-top:1.6rem}
+@media (min-width:720px){.pillars{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}}
+.pillars article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.pillars article:hover{transform:translateY(-4px);box-shadow:0 14px 26px rgba(18,40,58,.1);border-color:var(--primary-light)}
+.pillars h3{font-size:1.02rem;margin-bottom:.45rem;color:var(--primary-dark)}
+.pillars p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* ---------- Works ---------- */
+.works-toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  font:inherit;font-size:.88rem;cursor:pointer;padding:.45rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease;
+}
+.tag-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);transform:translateY(-1px)}
+.tag-btn.is-active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.tag-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;flex:1 1 240px;max-width:320px}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(27,107,106,.14)}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.92rem;width:100%;color:var(--ink);
+}
+.search-box input::placeholder{color:#8fa2b0}
+.search-icon{font-size:.95rem;color:var(--primary)}
+
+.works-grid{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media (min-width:640px){.works-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.works-grid{grid-template-columns:repeat(3,1fr)}}
+.work-card{
+  display:flex;flex-direction:column;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c2d5d9}
+.work-card:focus-within{border-color:var(--primary)}
+.work-thumb{aspect-ratio:16/10;overflow:hidden;background:#e6edf1}
+.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.work-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.work-tag{
+  display:inline-block;align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.06em;
+  color:var(--primary-dark);background:#e3f0ee;border-radius:999px;padding:.16rem .7rem;margin-bottom:.7rem;
+}
+.work-body h3{font-size:1.1rem;margin-bottom:.45rem}
+.work-body p{font-size:.93rem;color:var(--muted);margin-bottom:1rem;flex:1}
+.work-actions{display:flex;gap:.6rem;align-items:center}
+.react-btn{
+  font:inherit;font-size:.85rem;cursor:pointer;padding:.4rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  transition:background .2s ease,color .2s ease,border-color .2s ease,transform .18s ease;
+}
+.react-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);transform:translateY(-1px)}
+.react-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.react-btn.is-on{background:#fdece6;border-color:var(--accent);color:#a63a19;font-weight:600}
+.fav-btn.is-on{background:#e3f0ee;border-color:var(--primary);color:var(--primary-dark)}
+.works-empty{
+  margin:1.6rem 0 0;padding:1.2rem 1.4rem;border-radius:var(--radius);
+  background:#eef4f5;border:1px dashed #b9cdd2;color:var(--muted);font-size:.94rem;
+}
+[hidden]{display:none !important}
+.work-card.is-hidden{display:none}
+
+/* ---------- Process ---------- */
+.process{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process-grid{display:grid;gap:1.1rem;grid-template-columns:1fr;counter-reset:step}
+@media (min-width:720px){.process-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.process-grid{grid-template-columns:repeat(4,1fr)}}
+.step{
+  position:relative;padding:1.4rem 1.3rem 1.35rem;border-radius:var(--radius);
+  background:linear-gradient(180deg,#f7fbfb,#ffffff);border:1px solid var(--line);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.step-index{
+  display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.75rem;
+}
+.step h3{font-size:1.05rem;margin-bottom:.4rem;color:var(--ink)}
+.step p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* ---------- Journal ---------- */
+.journal-grid{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media (min-width:760px){.journal-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+.journal-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.journal-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.journal-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.journal-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.journal-meta{font-size:.8rem;color:var(--muted);margin-bottom:.5rem;letter-spacing:.04em}
+.journal-body h3{font-size:1.05rem;margin-bottom:.5rem}
+.journal-body p{font-size:.92rem;color:var(--muted);flex:1}
+.journal-actions{display:flex;gap:.6rem;margin-top:.9rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s ease,box-shadow .2s ease}
+.faq-item:hover{border-color:var(--primary-light)}
+.faq-item.is-open{border-color:var(--primary);box-shadow:0 12px 24px rgba(18,40,58,.08)}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;font-size:1rem;color:var(--ink);
+  background:transparent;border:0;cursor:pointer;padding:1.05rem 1.2rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--primary);font-weight:700;line-height:1;transition:transform .25s ease}
+.faq-item.is-open .faq-q::after{content:"–";transform:rotate(0deg)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.is-open .faq-a{max-height:340px}
+.faq-a p{margin:0 1.2rem 1.15rem;font-size:.94rem;color:var(--muted)}
+
+/* ---------- Contact ---------- */
+.contact-panel{
+  border-radius:calc(var(--radius) + 6px);
+  background:linear-gradient(135deg,#1b6b6a,#163f52 60%,#12283a);
+  color:#eaf2f4;padding:clamp(1.8rem,5vw,3.2rem);position:relative;overflow:hidden;
+}
+.contact-panel::after{
+  content:"";position:absolute;width:340px;height:340px;right:-100px;top:-120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(239,111,75,.35),transparent 65%);pointer-events:none;
+}
+.contact-inner{position:relative;z-index:1;max-width:700px}
+.contact-panel h2{font-size:clamp(1.5rem,3vw,2.05rem);color:#fff;margin-bottom:.6rem}
+.contact-panel p{color:#c3d9dd}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.4rem}
+.contact-panel .btn-ghost:hover{background:rgba(234,242,244,.16)}
+.contact-mail{font-weight:700;color:#ffd9c9;text-decoration:none;border-bottom:1px dashed rgba(255,217,201,.5)}
+.contact-mail:hover{color:#fff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--ink);color:#a9c0c8;padding:clamp(2rem,5vw,3rem) 0 1.6rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.3fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.08em;margin-bottom:.8rem}
+.footer-brand{font-size:1.05rem;font-weight:800;color:#fff;margin-bottom:.6rem;display:block}
+.site-footer p{font-size:.9rem;margin:0 0 .5rem}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:.45rem}
+.footer-links a{text-decoration:none;font-size:.9rem;color:#a9c0c8;transition:color .2s ease}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(169,192,200,.22);
+  font-size:.82rem;color:#84a0ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- Floating UI ---------- */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--primary-dark);font-size:1.05rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,visibility .25s ease,background .2s ease;z-index:70;
+}
+.to-top.is-show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary);color:#fff}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,18px);
+  background:var(--ink);color:#eaf2f4;font-size:.9rem;padding:.7rem 1.3rem;border-radius:999px;
+  box-shadow:0 16px 30px rgba(18,40,58,.3);opacity:0;visibility:hidden;
+  transition:opacity .25s ease,transform .25s ease,visibility .25s ease;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" style="position:absolute;left:-9999px;top:0">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">白慰扣桨<span>mv</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="主导航">
+      <a href="#about">品牌简介</a>
+      <a href="#works">影像作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#journal">影像志</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <p class="eyebrow">原创音乐视频 · 影像内容创作品牌</p>
+      <h1>白慰扣桨mv · 把一首歌拍成一片风景</h1>
+      <p class="hero-lead">白慰扣桨mv 是一支以原创音乐视频为主线的影像创作团队。从创意提案、分镜脚本到拍摄执行与后期调色，我们把声音当作主角，把画面当作副歌，让三到五分钟的短片承载一整首歌的情绪。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览影像作品</a>
+        <a class="btn btn-ghost" href="#contact">预约合作</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>68</strong><span>支原创 MV 已交付</span></li>
+        <li><strong>19</strong><span>组合作艺人与乐队</span></li>
+        <li><strong>6</strong><span>座城市拍摄覆盖</span></li>
+        <li><strong>4K</strong><span>母版与多平台版本</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <figure class="about-media">
+        <img src="https://picsum.photos/seed/baiweikoujiang-team/900/1125" alt="白慰扣桨mv 创作团队在水岸取景现场调整机位与光线" loading="lazy" width="900" height="1125">
+        <figcaption>白慰扣桨mv 团队在水岸外景现场确认机位与水面反光条件。</figcaption>
+      </figure>
+      <div class="about-copy">
+        <span class="kicker">品牌简介</span>
+        <h2>一支把画面当作副歌来写的影像团队</h2>
+        <p>白慰扣桨mv 成立于 2019 年，长期与独立音乐人、乐队及品牌方合作，承接从概念到成片的原创音乐视频制作。名字里的“白慰”取自留白与安慰两层意思：留白让画面有呼吸，安慰让作品有温度；“扣桨”则来自水岸拍摄的日常——桨落进水面的那一下，往往正好是节奏点。</p>
+        <p>团队常驻杭州与厦门，可承接全国范围的音乐视频拍摄。我们相信一支好的 MV 不是把歌词逐句拍成画面，而是替观众找到一个愿意反复回看的入口：一个动作、一处光线，或者一段没有台词的沉默。</p>
+        <div class="pillars">
+          <article>
+            <h3>创作理念</h3>
+            <p>先听歌，再想画面。我们从歌词里挑出三个关键动词，作为整支 MV 的视觉支点，其余镜头都为它们服务。</p>
+          </article>
+          <article>
+            <h3>视觉语言</h3>
+            <p>偏爱低饱和、高对比的色调，保留皮肤与材质本身的质感，让光线成为叙事的一部分而不是装饰。</p>
+          </article>
+          <article>
+            <h3>声音与画面</h3>
+            <p>后期阶段把音轨当作第一线索，剪辑点贴着人声气息与鼓点走，让画面节奏与音乐咬合得更紧。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影像作品</span>
+        <h2>白慰扣桨mv 的部分原创音乐视频</h2>
+        <p>收录近年完成的剧情向、现场纪录、概念动画与品牌定制作品。可以用标签筛选，也可以直接搜索标题或内容关键词。</p>
+      </div>
+
+      <div class="works-toolbar">
+        <div class="tags" role="group" aria-label="按作品类型筛选">
+          <button class="tag-btn is-active" type="button" data-tag="全部" aria-pressed="true">全部作品</button>
+          <button class="tag-btn" type="button" data-tag="剧情向" aria-pressed="false">剧情向</button>
+          <button class="tag-btn" type="button" data-tag="现场纪录" aria-pressed="false">现场纪录</button>
+          <button class="tag-btn" type="button" data-tag="概念动画" aria-pressed="false">概念动画</button>
+          <button class="tag-btn" type="button" data-tag="品牌定制" aria-pressed="false">品牌定制</button>
+        </div>
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <label for="workSearch" style="position:absolute;left:-9999px">搜索影像作品</label>
+          <input type="search" id="workSearch" placeholder="搜索作品标题或关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-tags="剧情向" data-title="扣桨入水">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/kv-paddle/800/500" alt="《扣桨入水》MV 中主角在清晨水面划桨的剧情镜头" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <span class="work-tag">剧情向</span>
+            <h3>《扣桨入水》</h3>
+            <p>为独立乐队拍摄的剧情 MV。故事从一次落水开始，把歌词里的迟疑拆成三段往返镜头，水面成为反复出现的节拍器。</p>
+            <div class="work-actions">
+              <button class="react-btn" type="button" data-like="128" aria-pressed="false">♥ <span class="count">128</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="概念动画" data-title="白慰">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/white-mist/800/500" alt="概念动画《白慰》中白雾与人物剪影交织的画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <span class="work-tag">概念动画</span>
+            <h3>《白慰》</h3>
+            <p>一支以水墨质感生成的概念动画，全片只用白、灰与一点暖橙。动画节奏完全跟随人声的气息起伏，没有一处多余转场。</p>
+            <div class="work-actions">
+              <button class="react-btn" type="button" data-like="96" aria-pressed="false">♥ <span class="count">96</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="现场纪录" data-title="夜航二十三点">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/night-ferry/800/500" alt="现场纪录《夜航二十三点》里乐手在夜间甲板演出的画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <span class="work-tag">现场纪录</span>
+            <h3>《夜航二十三点》</h3>
+            <p>在一艘夜间轮渡上完成的现场纪录拍摄，全片几乎只用自然光与船内灯。收音刻意保留了水流、引擎与风声。</p>
+            <div class="work-actions">
+              <button class="react-btn" type="button" data-like="211" aria-pressed="false">♥ <span class="count">211</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="品牌定制" data-title="潮线以北">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/north-tide/800/500" alt="品牌定制《潮线以北》中海岸线潮水退去的广角镜头" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <span class="work-tag">品牌定制</span>
+            <h3>《潮线以北》</h3>
+            <p>为户外品牌拍摄的品牌定制影像。团队从潮汐时间表里挑出合适的拍摄窗口，在一天之内完成了海岸线的一段连续长镜头。</p>
+            <div class="work-actions">
+              <button class="react-btn" type="button" data-like="74" aria-pressed="false">♥ <span class="count">74</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="剧情向" data-title="木纹里的回声">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/wood-echo/800/500" alt="剧情向 MV《木纹里的回声》里老木门与手部特写的画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <span class="work-tag">剧情向</span>
+            <h3>《木纹里的回声》</h3>
+            <p>把一段家族记忆装进一间老房子，MV 里几乎没有对白，用门轴、抽屉和移动的光斑来表达时间留下的刻度。</p>
+            <div class="work-actions">
+              <button class="react-btn" type="button" data-like="158" aria-pressed="false">♥ <span class="count">158</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="现场纪录" data-title="慢拍">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/slow-beat/800/500" alt="现场纪录《慢拍》中鼓手在排练室打拍子的画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <span class="work-tag">现场纪录</span>
+            <h3>《慢拍》</h3>
+            <p>排练室实拍，一个机位，一次过。慢拍段落刻意放慢剪接速度，让画面和音乐一起被拉长，留下喘息的空间。</p>
+            <div class="work-actions">
+              <button class="react-btn" type="button" data-like="103" aria-pressed="false">♥ <span class="count">103</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="works-empty" id="worksEmpty" hidden>没有找到匹配的作品。试试更换标签，或搜索“水岸”“现场”“概念”等更宽泛的关键词。</p>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">制作流程</span>
+        <h2>白慰扣桨mv 的四步影像工作法</h2>
+        <p>流程清晰，现场才不会浪费时间。四个环节由同一位主创贯穿，保证成片与最初的想法一致。</p>
+      </div>
+      <div class="process-grid">
+        <article class="step">
+          <span class="step-index">01</span>
+          <h3>创意提案</h3>
+          <p>先聊歌，再聊画面。我们从歌词里提取三个关键动词作为视觉支点，同时确认预算、周期与拍摄城市的可行范围。</p>
+        </article>
+        <article class="step">
+          <span class="step-index">02</span>
+          <h3>分镜脚本</h3>
+          <p>分镜会精确到秒，逐镜标注光源方向、景别与运动方式，让现场沟通成本降到最低，也便于提前处理版权与场地许可。</p>
+        </article>
+        <article class="step">
+          <span class="step-index">03</span>
+          <h3>拍摄执行</h3>
+          <p>最小团队、最轻器材。多数场景在一到两天内完成，并预留一个备用天气窗口，避免水岸或外景拍摄被突如其来的雨打断。</p>
+        </article>
+        <article class="step">
+          <span class="step-index">04</span>
+          <h3>后期交付</h3>
+          <p>调色、特效修复与声音混录同步推进，最终交付 4K 母版以及各平台适配的竖版、横版素材，方便直接上线发行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="journal">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影像志</span>
+        <h2>拍摄现场的观察与笔记</h2>
+        <p>关于光线、分镜与后期调色的日常记录，也是白慰扣桨mv 影像方法的一部分。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card">
+          <img src="https://picsum.photos/seed/journal-light/700/467" alt="清晨水岸逆光条件下的试拍画面与测光表读数" loading="lazy" width="700" height="467">
+          <div class="journal-body">
+            <p class="journal-meta">2026 年 11 月 · 拍摄手记</p>
+            <h3>水岸拍摄的三种光线判断法</h3>
+            <p>清晨、正午与日落前的色温差异会直接影响 MV 的情绪走向。我们用同一支镜头在不同时段试拍三次，只保留与副歌气质一致的那一次。</p>
+            <div class="journal-actions">
+              <button class="react-btn" type="button" data-like="42" aria-pressed="false">♥ <span class="count">42</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <img src="https://picsum.photos/seed/journal-storyboard/700/467" alt="桌面上摊开的分镜稿与秒表、铅笔的工作场景" loading="lazy" width="700" height="467">
+          <div class="journal-body">
+            <p class="journal-meta">2026 年 9 月 · 方法</p>
+            <h3>一支 MV 的分镜为什么要写到秒</h3>
+            <p>写到秒的分镜不是为了限制灵感，而是为了让现场知道哪个镜头可以放弃。当时间被标进表格，取舍就变成了一个可以被讨论的问题。</p>
+            <div class="journal-actions">
+              <button class="react-btn" type="button" data-like="57" aria-pressed="false">♥ <span class="count">57</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <img src="https://picsum.photos/seed/journal-grade/700/467" alt="后期调色台上显示器呈现的 MV 画面色彩与波形示波器" loading="lazy" width="700" height="467">
+          <div class="journal-body">
+            <p class="journal-meta">2026 年 7 月 · 后期</p>
+            <h3>调色时如何保住皮肤的血色</h3>
+            <p>压低饱和很容易，压到皮肤发灰就很难看。我们先锁定肤色区，再处理环境色，让冷调背景与暖调人物之间保持一条清晰的界线。</p>
+            <div class="journal-actions">
+              <button class="react-btn" type="button" data-like="88" aria-pressed="false">♥ <span class="count">88</span></button>
+              <button class="react-btn fav-btn" type="button" aria-pressed="false">☆ <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于原创音乐视频制作的常见疑问</h2>
+        <p>如果你关心的是周期、报价与授权范围，这里先给出几个常见答案，其余细节可以在沟通阶段一起确认。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">制作一支原创音乐视频通常需要多久？</button>
+          <div class="faq-a"><p>从创意提案到最终交付，常规周期为 4 至 6 周：筹备与分镜约两周，拍摄一到两天，后期调色与声音处理约两周。若需要跨城拍摄，建议再预留一周的档期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄前音乐人需要准备什么？</button>
+          <div class="faq-a"><p>一首确定版本的 demo、完整歌词文本，以及你希望回避的视觉元素。其余内容由白慰扣桨mv 在提案阶段补全，你只需要确认方向是否准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">只做单镜头或短片段可以吗？</button>
+          <div class="faq-a"><p>可以。我们提供单曲片段、现场花絮与概念短片的轻量方案，适合在正式投入前先测试画面方向，也适合单曲宣发期间的节奏更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外地拍摄如何安排？</button>
+          <div class="faq-a"><p>团队常驻杭州与厦门，外地拍摄按项目结算差旅与住宿，并鼓励提前一天踩点。水岸、老屋等特殊场地会提前确认拍摄许可与涨潮时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片可以用于商业投放吗？</button>
+          <div class="faq-a"><p>可以。我们会在报价阶段明确授权范围与期限。品牌定制项目默认包含全渠道投放授权，音乐人合作项目则按双方约定保留原作使用说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="container">
+      <div class="contact-panel">
+        <div class="contact-inner">
+          <span class="kicker" style="color:#ffd9c9">合作联系</span>
+          <h2>把这支 MV 交给白慰扣桨mv</h2>
+          <p>无论是单曲首发、现场纪录还是品牌定制，发送你的歌曲 demo 与大致档期，我们会在两个工作日内回复一份初步的影像方案与报价区间。</p>
+          <p>商务邮箱：<a class="contact-mail" href="mailto:hello@baiweikoujiang.example">hello@baiweikoujiang.example</a></p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:hello@baiweikoujiang.example">发送合作需求</a>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">白慰扣桨mv</span>
+        <p>原创音乐视频与影像制作品牌，提供创意提案、分镜脚本、拍摄执行与后期调色的一体化服务，常驻杭州与厦门。</p>
+        <p>把声音当作主角，把画面当作副歌。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#journal">影像志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul class="footer-links">
+          <li><a href="#works">原创音乐视频制作</a></li>
+          <li><a href="#works">现场纪录拍摄</a></li>
+          <li><a href="#works">概念动画短片</a></li>
+          <li><a href="#faq">授权与周期咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白慰扣桨mv · 原创音乐视频与影像制作</span>
+      <span>影像资料仅为版面示意，实际作品以交付版本为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.querySelector('.nav-toggle');
+  var primaryNav = document.getElementById('primary-nav');
+
+  navToggle.addEventListener('click', function () {
+    var open = primaryNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  primaryNav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      primaryNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---------- 作品筛选（标签 + 搜索） ---------- */
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyNote = document.getElementById('worksEmpty');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+
+    cards.forEach(function (card) {
+      var tags = (card.dataset.tags || '').split(',');
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var paragraph = card.querySelector('p');
+      var hay = (card.dataset.title + ' ' + card.dataset.tags + ' ' + (paragraph ? paragraph.textContent : '')).toLowerCase();
+      var matchQuery = !q || hay.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.classList.toggle('is-hidden', !show);
+      if (show) { visible++; }
+    });
+
+    emptyNote.hidden = visible > 0;
+  }
+
+  tagButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeTag = btn.dataset.tag;
+      tagButtons.forEach(function (item) {
+        var active = item === btn;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.dataset.like, 10) || 0;
+      var counter = btn.querySelector('.count');
+      var next = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('is-on', next);
+      if (counter) { counter.textContent = base + (next ? 1 : 0); }
+      showToast(next ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var label = btn.querySelector('.label');
+      var next = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('is-on', next);
+      if (label) { label.textContent = next ? '已收藏' : '收藏'; }
+      if (label) { btn.firstChild.textContent = next ? '★ ' : '☆ '; }
+      showToast(next ? '已加入收藏夹，可在本页继续浏览' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function (question) {
+    question.addEventListener('click', function () {
+      var item = question.closest('.faq-item');
+      var open = item.classList.toggle('is-open');
+      question.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('本页链接已复制到剪贴板');
+      }, function () {
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text) {
+    var holder = document.createElement('textarea');
+    holder.value = text;
+    holder.setAttribute('readonly', 'readonly');
+    holder.style.position = 'fixed';
+    holder.style.left = '-9999px';
+    document.body.appendChild(holder);
+    holder.select();
+    try {
+      document.execCommand('copy');
+      showToast('本页链接已复制到剪贴板');
+    } catch (err) {
+      showToast('复制失败，请手动复制浏览器地址栏链接');
+    }
+    document.body.removeChild(holder);
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(message) {
+    toastEl.textContent = message;
+    toastEl.classList.add('is-show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toastEl.classList.remove('is-show');
+    }, 2200);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+
+  function onScroll() {
+    toTop.classList.toggle('is-show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
